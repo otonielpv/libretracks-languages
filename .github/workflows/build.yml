@@ -1,0 +1,44 @@
+name: Build
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [voices.json, "guide/**", "scripts/**"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: otonielpv/LibreTracks
+          ref: dev
+          path: libretracks
+          persist-credentials: false
+          sparse-checkout: |
+            apps/desktop/src/locales
+            apps/remote/src/locales
+            packages/shared/src/eq/locales
+      - run: python3 scripts/build_texts.py libretracks
+      - name: Commit what changed
+        run: |
+          mkdir -p texts
+          git add manifest.json texts
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update languages"
+          git push
