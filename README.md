@@ -25,6 +25,12 @@ The voice must be yours, or you must have the permission of the person who
 speaks, also if you clone it with a tool. Say in the issue that it can be
 distributed with LibreTracks, and how you want to be credited.
 
+### Voices
+
+| Language | Voice |
+|---|---|
+| Ukrainian (`uk`) | [mstoiakevych](https://github.com/mstoiakevych) |
+
 ## Teach "Analyze song" your language
 
 See [guide/README.md](guide/README.md).
