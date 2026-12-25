@@ -8,6 +8,12 @@
         "sha256": "6da2754f5dc92097b342d053d4156450f76e5ea8c784b0548ab8593894504ec8",
         "revision": "a90ef77cb3b5",
         "sizeBytes": 381072
+      },
+      "voice": {
+        "revision": "3a1c3bb95212",
+        "sha256": "3a1c3bb9521217c59fab3dc40a7912c7df8e6e666fdf8cc7bc84f6eaa8ecc0d7",
+        "sizeBytes": 5259276,
+        "url": "https://github.com/otonielpv/libretracks-languages/releases/download/voice-uk-3a1c3bb95212/voice-uk.zip"
       }
     }
   ]
