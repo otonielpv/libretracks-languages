@@ -1,3 +1,14 @@
 {
-  "languages": []
+  "languages": [
+    {
+      "code": "uk",
+      "progress": 99,
+      "texts": {
+        "url": "https://raw.githubusercontent.com/otonielpv/libretracks-languages/main/texts/uk/a90ef77cb3b5.json",
+        "sha256": "6da2754f5dc92097b342d053d4156450f76e5ea8c784b0548ab8593894504ec8",
+        "revision": "a90ef77cb3b5",
+        "sizeBytes": 381072
+      }
+    }
+  ]
 }
