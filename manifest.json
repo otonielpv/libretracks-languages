@@ -4,10 +4,10 @@
       "code": "uk",
       "progress": 98,
       "texts": {
-        "url": "https://raw.githubusercontent.com/otonielpv/libretracks-languages/main/texts/uk/a90ef77cb3b5.json",
-        "sha256": "6da2754f5dc92097b342d053d4156450f76e5ea8c784b0548ab8593894504ec8",
-        "revision": "a90ef77cb3b5",
-        "sizeBytes": 381072
+        "url": "https://raw.githubusercontent.com/otonielpv/libretracks-languages/main/texts/uk/3837e8e842e2.json",
+        "sha256": "dcfb249772f1bba196432e0ec5c5f7f101c7bacb80e65c153ca000ab111512b6",
+        "revision": "3837e8e842e2",
+        "sizeBytes": 381484
       },
       "voice": {
         "revision": "3a1c3bb95212",
