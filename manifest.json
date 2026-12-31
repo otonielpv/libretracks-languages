@@ -2,12 +2,12 @@
   "languages": [
     {
       "code": "uk",
-      "progress": 98,
+      "progress": 96,
       "texts": {
-        "url": "https://raw.githubusercontent.com/otonielpv/libretracks-languages/main/texts/uk/3837e8e842e2.json",
-        "sha256": "dcfb249772f1bba196432e0ec5c5f7f101c7bacb80e65c153ca000ab111512b6",
-        "revision": "3837e8e842e2",
-        "sizeBytes": 381484
+        "url": "https://raw.githubusercontent.com/otonielpv/libretracks-languages/main/texts/uk/9da74f6529c5.json",
+        "sha256": "5deaf42f94cf8d4244e1c7b7cc3519d4b8acd9c931bdbbfe9a9d15a40e325902",
+        "revision": "9da74f6529c5",
+        "sizeBytes": 381748
       },
       "voice": {
         "revision": "3a1c3bb95212",
